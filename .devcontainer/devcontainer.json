@@ -1,0 +1,16 @@
+{
+  "name": "RISC-V 32-bit Dev Env",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools", 
+        "twxs.cmake"
+      ]
+    }
+  },
+  // 使用 root 或 vscode 用户皆可，这里保持默认 vscode 用户
+  "remoteUser": "vscode"
+}
